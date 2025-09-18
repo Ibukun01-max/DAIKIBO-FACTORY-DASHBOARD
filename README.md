@@ -1,6 +1,6 @@
 # 📊 Tableau Project — Daikibo Factory Dashboard  
 
-https://public.tableau.com/views/DAIKIBOFACTORYDASHBOARD/DAIKIBOFACTORYDASHBOARD?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link  
+https://github.com/Ibukun01-max/DAIKIBO-FACTORY-DASHBOARD/blob/main/DAIKIBO%20FACTORY%20DASHBOARD.twbx  
 
 This Tableau dashboard provides insights into **factory performance** and **device health status** of Dakibo Factory across multiple locations.  
 
@@ -19,7 +19,7 @@ This Tableau dashboard provides insights into **factory performance** and **devi
 3. Track device performance trends over time to prevent failures.  
 
 ## 📂 Files in this Repo  
--   https://public.tableau.com/views/DAIKIBOFACTORYDASHBOARD/DAIKIBOFACTORYDASHBOARD?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+-   https://github.com/Ibukun01-max/DAIKIBO-FACTORY-DASHBOARD/blob/main/DAIKIBO%20FACTORY%20DASHBOARD.twbx
 -   <img width="1453" height="855" alt="DAKIBO FACTORY DASHBOARD" src="https://github.com/user-attachments/assets/acd31866-dcc5-48ca-8132-647cfc646cb2" />
 
 
